@@ -417,3 +417,48 @@ article.confirmation-page {
         }
     }
 }
+
+/* =========================
+   PRINT STYLES
+   ========================= */
+@media print {
+
+  /* Remove non-essential layout elements */
+  header,
+  nav,
+  footer,
+  button,
+  .print-button,
+  .actions,
+  .controls {
+    display: none !important;
+  }
+
+  /* Ensure clean page layout */
+  body {
+    margin: 0;
+    padding: 0;
+    font-size: 12pt;
+    background: none;
+  }
+
+  /* Prevent awkward page breaks */
+  .confirmation,
+  .confirmation-details,
+  .ticket-summary {
+    page-break-inside: avoid;
+  }
+
+  /* Remove unnecessary spacing */
+  .container {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+  /* Make text print-friendly */
+  h1, h2, h3 {
+    margin-top: 0;
+  }
+
+}

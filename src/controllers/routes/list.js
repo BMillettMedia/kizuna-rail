@@ -1,4 +1,8 @@
-import { getAllRoutes, getListOfRegions, getListOfSeasons } from '../models/model.js';
+import { 
+    getAllRoutes, 
+    getListOfRegions, 
+    getListOfSeasons } 
+    from '../../models/model.js';
 
 export default async (req, res) => {
     const regions = await getListOfRegions();

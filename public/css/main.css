@@ -15,3 +15,13 @@
 @import 'components/columns-grid.css' layer(components);
 
 @import 'layout/all-layouts.css' layer(layout);
+
+@media print {
+  nav, footer, button {
+    display: none;
+  }
+
+  body {
+    margin: 0;
+  }
+}
